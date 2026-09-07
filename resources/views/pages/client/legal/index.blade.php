@@ -289,4 +289,54 @@
         </div>
     </section>
 
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 text-center mb-5">
+                    <h3 class="mb-2">@lang('legal.header.title_ld')</h3>
+                </div>
+
+                <div class="col-lg-7 col-12 ms-auto">
+                    <div class="custom-text-box mb-0">
+                        <h2 class="mb-3">@lang('legal.medical.title')</h2>
+
+                        <div class="mb-4">
+                            <span class="eeat-badge"><i class="bi-shield-check me-1"></i> @lang('legal.business.badges.b1')</span>
+                            <span class="eeat-badge"><i class="bi-file-earmark-text me-1"></i> @lang('legal.business.badges.b2')</span>
+                            <span class="eeat-badge"><i class="bi-check2-circle me-1"></i> @lang('legal.business.badges.b3')</span>
+                        </div>
+
+                        <p class="mb-3">
+                            @lang('legal.business.desc')
+                        </p>
+
+                        <ul class="custom-list mt-3 mb-4">
+                            <li class="custom-list-item d-flex">
+                                <i class="bi-check-circle-fill custom-text-box-icon me-2 text-success"></i>
+                                <strong>@lang('legal.medical6.medical_name')</strong> {!! __('legal.medical6.medical_name_val') !!}
+                            </li>
+                            <li class="custom-list-item d-flex">
+                                <i class="bi-check-circle-fill custom-text-box-icon me-2 text-success"></i>
+                                <strong>@lang('legal.medical6.license_no')</strong> {!! __('legal.medical6.license_val') !!}
+                            </li>
+                            <li class="custom-list-item d-flex">
+                                <i class="bi-check-circle-fill custom-text-box-icon me-2 text-success"></i>
+                                <strong>@lang('legal.medical6.date')</strong> {!! __('legal.medical6.date_val') !!}
+                            </li>
+                            <li class="custom-list-item d-flex">
+                                <i class="bi-check-circle-fill custom-text-box-icon me-2 text-success"></i>
+                                <strong>@lang('legal.medical6.scope')</strong> {!! __('legal.medical6.scope_val') !!}
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-12 mb-5 mb-lg-0">
+                    <img src="{{ asset('assets/client/images/legal/PHCN-GPHD-LD.jpg') }}" class="license-image img-fluid"
+                        alt="Giấy phép kinh doanh">
+                </div>
+            </div>
+        </div>
+    </section>
+
 @endsection

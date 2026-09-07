@@ -29,8 +29,9 @@ return [
         ],
         'branch_3' => [
             'name' => 'DG Gonstead Đà Lạt',
-            'address' => '7 Lương Thế Vinh, Xuân Hương - Đà Lạt, Lâm Đồng',
-            'phone' => '0943 91 33 11'
+            'address' => '17 Lương Thế Vinh, Xuân Hương - Đà Lạt, Lâm Đồng',
+            'phone' => '0943 91 33 11',
+            'phone2' => '0937 81 33 11'
         ],
         'hours_title' => 'Giờ làm việc chung',
         'hours_detail' => 'Thứ 2 - Thứ 7: 08:00 - 17:00',

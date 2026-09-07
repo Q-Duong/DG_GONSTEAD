@@ -158,6 +158,18 @@
                     </div>
 
                     <div class="apple-contact-card">
+                        <div class="apple-contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <div class="apple-contact-info">
+                            <h4 class="text-primary">@lang('contact.info.branch_3.name')</h4>
+                            <p><i class="bi bi-pin-map text-muted me-2"></i>@lang('contact.info.branch_3.address')</p>
+                            <p><i class="bi bi-telephone text-muted me-2"></i><a href="tel:0943913311"
+                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_3.phone')</a> - <a
+                                    href="tel:0937813311"
+                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_3.phone2')</a></p>
+                        </div>
+                    </div>
+
+                    <div class="apple-contact-card">
                         <div class="apple-contact-icon" style="background-color: #34c759;"><i class="bi bi-clock-fill"></i>
                         </div>
                         <div class="apple-contact-info">
@@ -196,6 +208,7 @@
                                     <option value="" disabled selected>@lang('contact.form.select_branch')</option>
                                     <option value="@lang('contact.info.branch_1.name')">@lang('contact.info.branch_1.name')</option>
                                     <option value="@lang('contact.info.branch_2.name')">@lang('contact.info.branch_2.name')</option>
+                                    <option value="@lang('contact.info.branch_3.name')">@lang('contact.info.branch_3.name')</option>
                                 </select>
                             </div>
                             <div class="mb-4 position-relative">
@@ -214,7 +227,7 @@
 
             <div class="row mt-5 pt-4">
                 <div class="row">
-                    <div class="col-md-6 mb-4">
+                    <div class="col-md-4 mb-4">
                         <h5 class="fw-bold mb-3">@lang('contact.info.branch_1.name')</h5>
                         <div class="apple-map-container">
                             <iframe
@@ -222,12 +235,23 @@
                                 allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                     </div>
-                    <div class="col-md-6 mb-4">
+
+                    <div class="col-md-4 mb-4">
                         <h5 class="fw-bold mb-3">@lang('contact.info.branch_2.name')</h5>
                         <div class="apple-map-container">
                             <iframe
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3725.2051968873866!2d105.75896900974288!3d20.984410187780774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31345348431ba949%3A0xbd97824930ccd540!2sDG%20Gonstead%20HN!5e0!3m2!1svi!2s!4v1786521446204!5m2!1svi!2s"
                                 allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <h5 class="fw-bold mb-3">@lang('contact.info.branch_3.name')</h5>
+                        <div class="apple-map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3903.595704250274!2d108.44270759999999!3d11.933199499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317113658119e305%3A0xaf3b20db863a964f!2zREcgR29uc3RlYWQgxJDDoCBM4bqhdA!5e0!3m2!1svi!2s!4v1788408497542!5m2!1svi!2s"
+                                allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                     </div>
                 </div>
