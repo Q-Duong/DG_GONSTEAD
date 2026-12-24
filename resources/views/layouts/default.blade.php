@@ -28,7 +28,7 @@
 
     <link rel="stylesheet" href="{{ asset('assets/client/styles/bootstrap.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/client/styles/bootstrap-icons.css') }}" type="text/css">
-    <link rel="stylesheet" href="{{ asset('assets/client/styles/style.css') }}?v={{ filemtime(public_path('assets/client/styles/style.css')) }}" type="text/css">
+    <link rel="stylesheet" href="{{ assetWithTime('assets/client/styles/style.css') }}" type="text/css">
     @stack('css')
 </head>
 
@@ -48,7 +48,7 @@
 
     <script src="{{ versionResource('assets/client/js/sticky.js') }}"></script>
     <script src="{{ versionResource('assets/client/js/counter.js') }}"></script>
-    <script src="{{ asset('assets/client/js/custom.js') }}?v={{ filemtime(public_path('assets/client/js/custom.js')) }}"></script>
+    <script src="{{ assetWithTime('assets/client/js/custom.js') }}"></script>
     {{-- <script src="{{ versionResource('assets/client/js/jquery-ui.min.js') }}" defer></script> --}}
     <script src="https://kit.fontawesome.com/4b68e3663c.js" crossorigin="anonymous" defer></script>
     <script src="{{ versionResource('assets/client/js/main.js') }}"></script>

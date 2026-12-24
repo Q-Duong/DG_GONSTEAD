@@ -26,6 +26,22 @@ if (!function_exists('versionResource')) {
     }
 }
 
+if (!function_exists('assetWithTime')) {
+    /**
+     * Link file tĩnh kèm thời gian sửa, để trình duyệt tự tải bản mới.
+     * Trên host, assets nằm ở public_html chứ không ở thư mục public của code.
+     */
+    function assetWithTime($path)
+    {
+        foreach ([request()->server('DOCUMENT_ROOT'), public_path()] as $root) {
+            if ($root && is_file($root . '/' . $path)) {
+                return asset($path) . '?v=' . filemtime($root . '/' . $path);
+            }
+        }
+        return versionResource($path);
+    }
+}
+
 if (!function_exists('saveFileSource')) {
     function saveFileSource($file)
     {

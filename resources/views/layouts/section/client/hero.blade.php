@@ -40,5 +40,5 @@
     </div>
 </section>
 @push('js')
-    <script src="{{ asset('assets/client/js/hero-slider.js') }}?v={{ filemtime(public_path('assets/client/js/hero-slider.js')) }}"></script>
+    <script src="{{ assetWithTime('assets/client/js/hero-slider.js') }}"></script>
 @endpush
