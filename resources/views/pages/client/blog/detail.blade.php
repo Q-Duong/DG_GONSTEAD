@@ -2,8 +2,10 @@
 
 @section('title', $blog->blog_title . ' | DG Gonstead')
 @section('seo_description', Str::limit(strip_tags($blog->blog_content), 150))
-{{-- Nếu trong Database có lưu đường dẫn ảnh, bạn mở comment dòng dưới và gắn biến vào --}}
-{{-- @section('seo_image', asset('storage/' . $blog->blog_image)) --}}
+@php
+    $blogImage = $blog->blog_image ? asset('storage/' . $blog->blog_image) : asset('assets/client/images/news/medium-shot-1.jpg');
+@endphp
+@section('seo_image', $blogImage)
 
 @push('css')
     <style>
@@ -135,7 +137,7 @@
                     </div>
                 </div>
 
-                <img src="{{ asset('assets/client/images/news/medium-shot-1.jpg') }}" alt="{{ $blog->blog_title }}"
+                <img src="{{ $blogImage }}" alt="{{ $blog->blog_title }}"
                     class="blog-hero-image">
 
                 <div class="blog-content">

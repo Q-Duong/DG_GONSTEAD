@@ -4,15 +4,10 @@ namespace App\Http\Controllers;
 
 class ConfigController extends Controller
 {
-    public function clearRoute()
+    public function clearAll()
     {
-        \Artisan::call('route:clear');
-        echo ('route clear is available for configuration ');
-    }
+        \Artisan::call('optimize:clear');
 
-    public function clearCache()
-    {
-        \Artisan::call('config:cache');
-        echo ('Config cache is available for configuration ');
+        return redirect()->route('admin.dashboard.index')->with('success', 'Đã xóa cache');
     }
 }

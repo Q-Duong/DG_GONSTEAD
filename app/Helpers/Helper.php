@@ -31,7 +31,7 @@ if (!function_exists('saveFileSource')) {
     {
         $fileName = $file->getClientOriginalName();
         $getName = current(explode('.', $fileName));
-        $fileNameConvert = Str::slug($getName) . '.' . $file->getClientOriginalExtension();
+        $fileNameConvert = (Str::slug($getName) ?: 'image') . '.' . $file->extension();
         $folder = uniqid();
         Storage::putFileAs('tmp/' . $folder, $file, $fileNameConvert);
         $response = ['folder' => $folder, 'fileName' => $fileNameConvert];
@@ -44,19 +44,11 @@ if (!function_exists('saveImagesCK')) {
     {
         $fileName = $file->getClientOriginalName();
         $getName = current(explode('.', $fileName));
-        $fileNameConvert = Str::slug($getName) . '.' . $file->getClientOriginalExtension();
+        $fileNameConvert = (Str::slug($getName) ?: 'image') . '-' . uniqid() . '.' . $file->extension();
         Storage::putFileAs('public/content/', $file, $fileNameConvert);
         $url = asset('storage/content/' . $fileNameConvert);
         $response = ['url' => $url, 'fileName' => $fileNameConvert];
         return $response;
-    }
-}
-
-if (!function_exists('deleteImageFileDrive')) {
-    function deleteImageFileDrive($path)
-    {
-        Storage::cloud()->delete($path);
-        return true;
     }
 }
 

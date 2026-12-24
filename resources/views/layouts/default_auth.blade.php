@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 
 <head>
-    <title>Medicen</title>
+    <title>DG Gonstead - Quản trị</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <link rel='shortcut icon' href="{{ asset('frontend/img/new-logo.jpg') }}" />
+    <link rel='shortcut icon' href="{{ asset('assets/images/logo/dg-gonstead-logo.png') }}" />
     <script type="application/x-javascript">
     addEventListener("load", function() {
         setTimeout(hideURLbar, 0);
@@ -25,11 +25,13 @@
     <link href="{{ versionResource('assets/admin/css/responsive-jqueryui.min.css') }}" rel="stylesheet"
         as="style" />
     <link href="{{ versionResource('assets/admin/css/themes-base-jquery-ui.css') }}" rel="stylesheet" as="style" />
-    <link href="{{ versionResource('assets/admin/css/overview.built.css') }}" rel='stylesheet' type='text/css'
+    <link href="{{ versionResource('assets/css/overview.built.css') }}" rel='stylesheet' type='text/css'
         as="style" />
-    <link rel="stylesheet" href="{{ versionResource('assets/admin/css/built/unified.css') }}" type="text/css"
+    <link rel="stylesheet" href="{{ versionResource('assets/css/built/unified.css') }}" type="text/css"
         as="style">
     <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.1/morris.css" as="style" />
+    <!-- Icon dùng ở trang cảm nhận -->
+    <link rel="stylesheet" href="{{ versionResource('assets/client/styles/bootstrap-icons.css') }}" as="style" />
     <!-- //select2 -->
     <link href="{{ versionResource('assets/admin/css/select2.min.css') }}" rel="stylesheet" as="style" />
     @stack('css')

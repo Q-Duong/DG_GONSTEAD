@@ -23,13 +23,14 @@ class BlogRequestForm extends FormRequest
     {
         if ($this->isMethod('post')) {
             return [
-                'blog_title' => 'required',
-                'blog_image' => 'required',
+                'blog_title' => 'required|string|max:255',
+                'blog_image' => 'required|string|exists:temp_files,folder',
                 'blog_content' => 'required',
             ];
         } elseif ($this->isMethod('put') || $this->isMethod('patch')) {
             return [
-                'blog_title' => 'required',
+                'blog_title' => 'required|string|max:255',
+                'blog_image' => 'nullable|string|exists:temp_files,folder',
                 'blog_content' => 'required',
             ];
         }
@@ -41,7 +42,9 @@ class BlogRequestForm extends FormRequest
         return [
             'blog_title.required' => 'Vui lòng điền thông tin',
             'blog_content.required' => 'Vui lòng điền thông tin',
-            'blog_image.required' => 'Vui lòng chọn file'
+            'blog_image.required' => 'Vui lòng chọn file',
+            'blog_image.exists' => 'Ảnh tải lên không hợp lệ, vui lòng chọn lại',
+            'blog_title.max' => 'Tên bài viết tối đa 255 ký tự',
         ];
     }
 }

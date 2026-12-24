@@ -1,8 +1,8 @@
 <header class="header fixed-top clearfix">
     <!--logo start-->
     <div class="brand">
-        <a href="{{ route('admin.dashboard.index') }}" class="logo">
-            Medicen
+        <a href="{{ route('admin.dashboard.index') }}" class="logo" style="font-size: 20px; white-space: nowrap;">
+            DG Gonstead
         </a>
         <div class="sidebar-toggle-box">
             <div class="fa fa-bars"></div>
@@ -103,7 +103,10 @@
             </li>
             <!-- user login dropdown start-->
             <li>
-                <div class="bmucDg"></div>
+                <form action="{{ route('admin.logout') }}" method="POST">
+                    @csrf
+                    <button type="submit" class="btn btn-default">Đăng xuất</button>
+                </form>
             </li>
             
             <!-- user login dropdown end -->

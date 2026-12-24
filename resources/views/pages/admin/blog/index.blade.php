@@ -4,13 +4,16 @@
     <link rel="stylesheet" href="{{ versionResource('assets/css/support/accountant.css') }}" type="text/css" as="style" />
 @endpush
 @section('admin_content')
+    @if (session('success'))
+        <div class="alert alert-success">{{ session('success') }}</div>
+    @endif
     <div class="table-agile-info">
         <div class="panel-heading">
             Liệt kê bài viết
         </div>
         <div class="table-responsive table-content">
             <div id="table-scroll" class="table-scroll">
-                <table class="table">
+                <table class="table" style="width: 100%; min-width: 0;">
                     <thead>
                         <tr class="section-title">
                             <th>Tên bài viết</th>
@@ -22,19 +25,21 @@
                         @foreach ($getAllBlog as $key => $blog)
                             <tr>
                                 <td>{{ $blog->blog_title }}</td>
-                                <td><img class="img-fluid" src="{{ asset('storage/' . $blog->blog_image) }}"
-                                        alt="">
+                                <td>
+                                    @if ($blog->blog_image)
+                                        <img src="{{ asset('storage/' . $blog->blog_image) }}" alt="" style="max-width: 120px;">
+                                    @endif
                                 </td>
                                 <td class="management">
-                                    <a href="{{ route('blog.edit', $blog->id) }}" class="management-btn"><i
-                                            class="fa fa-pencil-square-o text-success text-active"></i>
+                                    <a href="{{ route('admin.blog.edit', $blog->id) }}" class="management-btn"><i
+                                            class="bi bi-pencil text-success"></i>
                                     </a>
-                                    <form action="{{ route('blog.destroy', $blog->id) }}" method="POST">
+                                    <form action="{{ route('admin.blog.destroy', $blog->id) }}" method="POST">
                                         @method('delete')
                                         @csrf
-                                        <button onclick="return confirm('Bạn có chắc muốn xóa bài viết?')" href=""
+                                        <button onclick="return confirm('Bạn có chắc muốn xóa bài viết?')"
                                             class="management-btn button-submit">
-                                            <i class="fa fa-times text-danger text"></i>
+                                            <i class="bi bi-trash text-danger"></i>
                                         </button>
                                     </form>
                                 </td>
@@ -50,6 +55,3 @@
         {{ $getAllBlog->links('pagination::custom') }}
     </div>
 @endsection
-@push('js')
-    <script src="{{ versionResource('assets/js/support/essential.js') }}"></script>
-@endpush

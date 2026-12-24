@@ -17,10 +17,11 @@ class AdminMiddleWare
      */
     public function handle(Request $request, Closure $next)
     {
-        if (Auth::user()->role == 0 || Auth::user()->role == 1) {
+        // Role có thể lưu dạng số (0, 1) hoặc chữ ('admin') tùy database
+        if (in_array((string) Auth::user()->role, ['0', '1', 'admin'], true)) {
             return $next($request);
         } else {
-            return Redirect()->route('403');
+            abort(403);
         }
     }
 }

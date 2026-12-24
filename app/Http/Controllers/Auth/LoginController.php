@@ -29,7 +29,7 @@ class LoginController extends Controller
      *
      * @var string
      */
-    protected $redirectTo = '/login';
+    protected $redirectTo = RouteServiceProvider::HOME;
 
     /**
      * Create a new controller instance.
@@ -39,21 +39,25 @@ class LoginController extends Controller
     public function __construct()
     {
         $this->middleware('guest')->except('logout');
+        $this->middleware('throttle:10,1')->only('login');
     }
     function showLoginForm(){
         if(Auth::check()){
-            return Redirect::route('dashboard.index');
+            return Redirect::route('admin.dashboard.index');
         }else{
             return view('pages.admin.login.index');
         }
     }
     function login(Request $request){
-        $data=$request->all();
+        $data = $request->validate([
+            'account_username' => 'required|string',
+            'account_password' => 'required|string',
+        ]);
         if(Auth::attempt([
                 'email' => $data['account_username'],
                 'password' => $data['account_password']
             ],true)){
-            return Redirect::route('dashboard.index');
+            return Redirect::route('admin.dashboard.index');
         }else{
             return Redirect::route('login')->with('error','Tài khoản hoặc mật khẩu không đúng');
         }

@@ -7,7 +7,7 @@
                     <a class="{{ request()->routeIs('admin.dashboard.index') ? 'active' : '' }}"
                         href="{{ route('admin.dashboard.index') }}">
                         <i class="far fa-chart-bar"></i>
-                        <span>Thống kê doanh thu</span>
+                        <span>Trang chủ admin</span>
                     </a>
                 </li>
                 <li class="sub-menu">
@@ -30,6 +30,13 @@
                             </a>
                         </li>
                     </ul>
+                </li>
+                <li>
+                    <a class="{{ request()->routeIs('admin.testimonials.*') ? 'active' : '' }}"
+                        href="{{ route('admin.testimonials.index') }}">
+                        <i class="far fa-comments"></i>
+                        <span>Cảm nhận khách hàng</span>
+                    </a>
                 </li>
             </ul>
             <!-- sidebar menu end-->

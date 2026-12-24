@@ -14,7 +14,7 @@
                 </header>
                 <div class="panel-body">
                     <div class="position-center">
-                        <form action="{{ route('blog.store') }}" method="post" enctype="multipart/form-data"
+                        <form action="{{ route('admin.blog.store') }}" method="post" enctype="multipart/form-data"
                             id="post">
                             @csrf
                             <div class="form-group @error('blog_title') has-error @enderror">
@@ -33,26 +33,15 @@
                                     <div class="alert-error"><i class="fas fa-exclamation-circle"></i> {{ $message }}</div>
                                 @enderror
                             </div>
-                            {{-- <div class="form-group @error('post_desc') has-error @enderror">
-                                <label for="exampleInputPassword1">Tóm tắt bài viết</label>
-                                <textarea name="post_desc" class="textarea-control" rows="3" placeholder="Điền tóm tắt bài viết">
-                            {{ old('post_desc') }}
-                            </textarea>
-                                @error('post_desc')
-                                    <div class="alert-error"><i class="fas fa-exclamation-circle"></i> {{ $message }}</div>
-                                @enderror
-                            </div> --}}
                             <div class="form-group @error('blog_content') has-error @enderror">
                                 <label for="exampleInputPassword1">Nội dung bài viết</label>
-                                <textarea name="blog_content" class="textarea-control" id="editor" placeholder="Điền nội dung bài viết">
-                                {{ old('blog_content') }}
-                            </textarea>
+                                <textarea name="blog_content" class="textarea-control" id="editor" placeholder="Điền nội dung bài viết">{{ old('blog_content') }}</textarea>
                                 @error('blog_content')
                                     <div class="alert-error"><i class="fas fa-exclamation-circle"></i> {{ $message }}
                                     </div>
                                 @enderror
                             </div>
-                            <button type="submit" class="primary-btn-submit">Thêm bài viết</button>
+                            <button type="submit" class="primary-btn-submit button-submit">Thêm bài viết</button>
                         </form>
                     </div>
                 </div>
@@ -67,8 +56,9 @@
     <script src="{{ versionResource('assets/admin/js/file/filepond-preview.js') }}" defer></script>
     <script src="{{ versionResource('assets/admin/js/file/handle-file.js') }}" defer></script>
     <script type="text/javascript">
-        var url_file_process = "{{ route('file.process') }}";
-        var url_file_revert = "{{ route('file.revert') }}";
-        var url_file_destroy_content = "{{ route('file.destroy_content') }}";
+        var url_upload_image_ck = "{{ route('admin.file.upload_image_ck', ['_token' => csrf_token()]) }}";
+        var url_file_process = "{{ route('admin.file.process') }}";
+        var url_file_revert = "{{ route('admin.file.revert') }}";
+        var url_file_destroy_content = "{{ route('admin.file.destroy_content') }}";
     </script>
 @endpush
