@@ -965,45 +965,7 @@
                 <div class="col-lg-5 col-12 mb-5 mb-lg-0">
                     <h3 class="fw-bold mb-4">@lang('contact.info.heading')</h3>
 
-                    <div class="apple-contact-card">
-                        <div class="apple-contact-icon"><i class="bi bi-building"></i></div>
-                        <div class="apple-contact-info">
-                            <h4 class="text-primary">@lang('contact.info.branch_1.name')</h4>
-                            <p><i class="bi bi-pin-map text-muted me-2"></i>@lang('contact.info.branch_1.address')</p>
-                            <p><i class="bi bi-telephone text-muted me-2"></i><a href="tel:1900633287"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_1.phone3')</a> - <a
-                                    href="tel:0972767973"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_1.phone')</a> - <a
-                                    href="tel:0777821112"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_1.phone2')</a></p>
-                        </div>
-                    </div>
-
-                    <div class="apple-contact-card">
-                        <div class="apple-contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
-                        <div class="apple-contact-info">
-                            <h4 class="text-primary">@lang('contact.info.branch_2.name')</h4>
-                            <p><i class="bi bi-pin-map text-muted me-2"></i>@lang('contact.info.branch_2.address')</p>
-                            <p><i class="bi bi-telephone text-muted me-2"></i><a href="tel:0931711319"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_2.phone')</a> - <a
-                                    href="tel:0931731319"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_2.phone2')</a> - <a
-                                    href="tel:0931761319"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_2.phone3')</a></p>
-                        </div>
-                    </div>
-
-                    <div class="apple-contact-card">
-                        <div class="apple-contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
-                        <div class="apple-contact-info">
-                            <h4 class="text-primary">@lang('contact.info.branch_3.name')</h4>
-                            <p><i class="bi bi-pin-map text-muted me-2"></i>@lang('contact.info.branch_3.address')</p>
-                            <p><i class="bi bi-telephone text-muted me-2"></i><a href="tel:0943913311"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_3.phone')</a> - <a
-                                    href="tel:0937813311"
-                                    class="text-decoration-none text-dark fw-bold">@lang('contact.info.branch_3.phone2')</a></p>
-                        </div>
-                    </div>
+                    @include('layouts.section.client.branch.cards')
 
                     <div class="apple-contact-card">
                         <div class="apple-contact-icon" style="background-color: #34c759;"><i
@@ -1039,9 +1001,7 @@
                             <div class="mb-4 position-relative">
                                 <select name="branch" class="apple-form-control w-100">
                                     <option value="" disabled selected>@lang('contact.form.select_branch')</option>
-                                    <option value="@lang('contact.info.branch_1.name')">@lang('contact.info.branch_1.name')</option>
-                                    <option value="@lang('contact.info.branch_2.name')">@lang('contact.info.branch_2.name')</option>
-                                    <option value="@lang('contact.info.branch_3.name')">@lang('contact.info.branch_3.name')</option>
+                                    @include('layouts.section.client.branch.options')
                                 </select>
                             </div>
                             <div class="mb-4 position-relative">
@@ -1059,35 +1019,7 @@
 
                 <div class="mt-5 pt-4">
                     <div class="row">
-                        <div class="col-md-4 mb-4">
-                            <h5 class="fw-bold mb-3">@lang('contact.info.branch_1.name')</h5>
-                            <div class="apple-map-container">
-                                <iframe
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.406329420679!2d106.7556882!3d10.780158799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752500640e2cbf%3A0xda2338d491d15f40!2zQ8ahIHPhu58ga-G7uSB0aHXhuq10IFBIQ04gREcgR29uc3RlYWQ!5e0!3m2!1svi!2s!4v1757240983574!5m2!1svi!2s"
-                                    allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-                            </div>
-                        </div>
-                        
-                        <div class="col-md-4 mb-4">
-                            <h5 class="fw-bold mb-3">@lang('contact.info.branch_2.name')</h5>
-                            <div class="apple-map-container">
-                                <iframe
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3725.2051968873866!2d105.75896900974288!3d20.984410187780774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31345348431ba949%3A0xbd97824930ccd540!2sDG%20Gonstead%20HN!5e0!3m2!1svi!2s!4v1786521446204!5m2!1svi!2s"
-                                    allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-                            </div>
-                        </div>
-
-                        <div class="col-md-4 mb-4">
-                            <h5 class="fw-bold mb-3">@lang('contact.info.branch_3.name')</h5>
-                            <div class="apple-map-container">
-                                <iframe
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3903.595704250274!2d108.44270759999999!3d11.933199499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317113658119e305%3A0xaf3b20db863a964f!2zREcgR29uc3RlYWQgxJDDoCBM4bqhdA!5e0!3m2!1svi!2s!4v1788408497542!5m2!1svi!2s"
-                                    allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-                            </div>
-                        </div>
+                    @include('layouts.section.client.branch.maps')
                     </div>
                 </div>
             </div>

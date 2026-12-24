@@ -16,15 +16,25 @@ return [
         'branch_1' => [
             'name' => 'DG Gonstead Ho Chi Minh City',
             'address' => '94 Dong Van Cong, Cat Lai Ward, Ho Chi Minh City (Intersection with Ta Hien Street)',
-            'phone' => '0972 76 79 73'
+            'phones' => ['1900 633 287', '0972 76 7973', '0777 82 1112'],
         ],
         'branch_2' => [
+            'name' => 'DG Gonstead Hanoi',
+            'address' => '63 Louis I, Louis City Dai Mo Urban Area, Dai Mo Ward, Hanoi',
+            'phones' => ['1900 633 287', '0931 73 1319', '0931 76 1319'],
+        ],
+        'branch_3' => [
             'name' => 'DG Gonstead Da Lat',
-            'address' => '7 Luong The Vinh, Xuan Huong - Da Lat, Lam Dong',
-            'phone' => '0977 49 1234'
+            'address' => '17 Luong The Vinh, Xuan Huong - Da Lat, Lam Dong',
+            'phones' => ['1900 633 287', '0937 81 3311', '0937 91 3311'],
+        ],
+        'branch_4' => [
+            'name' => 'DG Gonstead Da Nang',
+            'address' => '247 Nguyen Sinh Sac, Hoa Khanh Ward, Da Nang',
+            'phones' => ['1900 633 287', '0787 60 1319', '0787 79 1319'],
         ],
         'hours_title' => 'Working Hours',
-        'hours_detail' => 'Mon - Sat: 08:00 AM - 05:00 PM',
+        'hours_detail' => 'Mon - Sat: 07:00 AM - 05:00 PM',
     ],
 
     'form' => [

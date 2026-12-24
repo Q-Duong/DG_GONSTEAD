@@ -16,25 +16,25 @@ return [
         'branch_1' => [
             'name' => 'DG Gonstead TP. Hồ Chí Minh',
             'address' => '94 Đồng Văn Cống, P. Cát Lái, TP. Hồ Chí Minh (Ngã ba giao với đường Tạ Hiện)',
-            'phone' => '0972 76 79 73',
-            'phone2' => '0777 82 11 12',
-            'phone3' => '1900 633 287'
+            'phones' => ['1900 633 287', '0972 76 7973', '0777 82 1112'],
         ],
         'branch_2' => [
             'name' => 'DG Gonstead Hà Nội',
-            'address' => '63 Louis I, Khu đô thi Louis City Đại Mỗ, P. Đại Mỗ, Hà Nội',
-            'phone' => '0931 71 13 19',
-            'phone2' => '0931 73 13 19',
-            'phone3' => '0931 76 13 19'
+            'address' => '63 Louis I, Khu đô thị Louis City Đại Mỗ, P. Đại Mỗ, Hà Nội',
+            'phones' => ['1900 633 287', '0931 73 1319', '0931 76 1319'],
         ],
         'branch_3' => [
             'name' => 'DG Gonstead Đà Lạt',
             'address' => '17 Lương Thế Vinh, Xuân Hương - Đà Lạt, Lâm Đồng',
-            'phone' => '0943 91 33 11',
-            'phone2' => '0937 81 33 11'
+            'phones' => ['1900 633 287', '0937 81 3311', '0937 91 3311'],
+        ],
+        'branch_4' => [
+            'name' => 'DG Gonstead Đà Nẵng',
+            'address' => '247 Nguyễn Sinh Sắc, P. Hoà Khánh, Đà Nẵng',
+            'phones' => ['1900 633 287', '0787 60 1319', '0787 79 1319'],
         ],
         'hours_title' => 'Giờ làm việc chung',
-        'hours_detail' => 'Thứ 2 - Thứ 7: 08:00 - 17:00',
+        'hours_detail' => 'Thứ 2 - Thứ 7: 07:00 - 17:00',
     ],
 
     'form' => [

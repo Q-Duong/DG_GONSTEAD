@@ -54,12 +54,10 @@
 
                 <p class=" mb-2">
                     <i class="bi bi-phone me-2 site-footer-link"></i>
-                    <a href="tel:1900633287" class="site-footer-link">@lang('master_pages.footer.phone') @lang('contact.info.branch_1.phone3')&nbsp;</a> -
-                    <a href="tel:0972767973" class="site-footer-link">
-                        &nbsp;@lang('contact.info.branch_1.phone')&nbsp;</a>
-                    -
-                    <a href="tel:0777821112" class="site-footer-link">&nbsp;@lang('contact.info.branch_1.phone2')
-                    </a>
+                    <span class="site-footer-link">@lang('master_pages.footer.phone')</span>
+                    @foreach (__('contact.info.branch_1.phones') as $phone)
+                        <a href="tel:{{ str_replace(' ', '', $phone) }}" class="site-footer-link text-nowrap">{{ $phone }}</a>{{ $loop->last ? '' : ' -' }}
+                    @endforeach
                 </p>
 
                 <p class=" mb-4 site-footer-link">
