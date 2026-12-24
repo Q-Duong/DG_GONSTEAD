@@ -3,7 +3,7 @@
 return [
     'seo' => [
         'title' => 'DG Gonstead - Cơ xương khớp - Thoát vị đĩa đệm',
-        'description' => 'DG Gonstead ứng dụng kỹ thuật nắn chỉnh cột sống Gonstead , điều trị thoát vị đĩa đệm, thoái hóa cột sống an toàn, không cần phẫu thuật.',
+        'description' => 'DG Gonstead ứng dụng kỹ thuật nắn chỉnh cột sống Gonstead, điều trị thoát vị đĩa đệm, thoái hóa cột sống an toàn, không cần phẫu thuật.',
     ],
 
     'header' => [
@@ -49,26 +49,26 @@ return [
         'news1' => [
             'date' => '12:18 28/02/2026',
             'title' => 'Đào Anh Dũng - Người xây nền móng cho điều trị cột sống chuẩn mực tại Việt Nam',
-            'body' => 'TRUNG TÂM THÔNG TIN TƯ LIỆU SỨC KHỎE VÀ CỘNG ĐỒNG',
+            'body' => 'Sức khỏe và Cộng đồng',
             'img_alt' => 'Đào Anh Dũng',
         ],
         'news2' => [
             'date' => '16:43 24/03/2026',
             'title' => 'DG Gonstead và sứ mệnh phục hồi cột sống không xâm lấn',
-            'body' => 'TRANG THÔNG TIN TRUYỀN THÔNG PHÁP LUẬT & CUỘC SỐNG',
+            'body' => 'Pháp luật & Cuộc sống',
             'img_alt' => 'Sứ mệnh DG Gonstead',
         ],
     ],
 
     'services' => [
-        'intro_desc' => 'DG Gonstead tập trung vào phương pháp điều trị “không phẫu thuật, không dùng thuốc, không xâm lấn”, ứng dụng kỹ thuật nắn chỉnh cột sống theo nguyên lý Gonstead, kết hợp phục hồi chức năng và chẩn đoán hình ảnh chính xác giúp mỗi cá nhân tái thiết lập trạng thái cân bằng cơ – xương – thần kinh, điều trị nhiều căn bệnh liên quan đến cột sống hệ thần kinh với những triệu chứng sau:',
+        'intro_desc' => 'DG Gonstead tập trung vào phương pháp điều trị “không phẫu thuật, không dùng thuốc, không xâm lấn”, ứng dụng kỹ thuật nắn chỉnh cột sống theo nguyên lý Gonstead, kết hợp phục hồi chức năng và chẩn đoán hình ảnh chính xác giúp mỗi cá nhân tái thiết lập trạng thái cân bằng cơ – xương – thần kinh, điều trị nhiều căn bệnh liên quan đến cột sống và hệ thần kinh với những triệu chứng sau:',
         'symptoms' => [
             'Viêm khớp', 'Gai xương', 'Hội chứng ống cổ tay', 'Đau cổ mãn tính', 'Bệnh thoái hóa khớp',
             'Phình và thoát vị đĩa đệm', 'Chóng mặt', 'Đau cơ xơ hóa', 'Tư thế đầu đưa ra trước', 'Đau đầu',
             'Đau gối', 'Đau lưng dưới', 'Đau lưng giữa', 'Chứng đau nửa đầu', 'Tê bì và châm chích (tay và chân)',
             'Đau cổ', 'Vẹo cột sống', 'Đau thần kinh tọa', 'Đau vai và cánh tay', 'Chấn thương thể thao',
             'Sai lệch đường cong cổ sinh lý của cột sống', 'Đau và căng thẳng ở cột sống', 'Rối loạn khớp thái dương hàm',
-            'Vẹo cổ (nghiêng cổ bất thường)', 'Cổ bị chấn động mạnh ,đột ngột do tai nạn (thường do tai nạn giao thông)',
+            'Vẹo cổ (nghiêng cổ bất thường)', 'Cổ bị chấn động mạnh, đột ngột do tai nạn (thường do tai nạn giao thông)',
             'Chóng mặt và rối loạn thăng bằng', 'Trào ngược axit dạ dày', 'Dị ứng', 'Tự kỷ, Liệt Bell (liệt dây thần kinh mặt)',
             'Bại não', 'Bệnh Crohn (viêm ruột mạn tính)', 'Chức năng miễn dịch', 'Hội chứng ruột kích thích', 'Rối loạn thần kinh',
             'Đau liên quan đến thai kỳ', 'Bệnh rễ thần kinh (chèn ép rễ thần kinh)', 'Chấn thương do căng thẳng lặp đi lặp lại (Repetitive Strain Injury – RSI)',
@@ -105,7 +105,7 @@ return [
 
     'testimonials' => [
         'title' => 'Cảm Nhận Của Khách Hàng',
-        'subtitle' => 'Hơn 5,000+ bệnh nhân đã tìm lại cuộc sống không đau nhức.',
+        'subtitle' => 'Hơn 18.000 bệnh nhân đã tìm lại cuộc sống không đau nhức.',
         'button' => 'Xem thêm',
         'reviews' => [
             '1' => [
@@ -138,6 +138,8 @@ return [
 
     'button' => [
         'view_more' => 'Xem thêm',
+        'book' => 'Đặt lịch khám',
+        'read_article' => 'Đọc bài viết',
     ],
 
     'social' => [

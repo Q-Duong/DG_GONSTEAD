@@ -21,7 +21,7 @@
                     </li> --}}
 
                     <li class="footer-menu-item">
-                        <a class="footer-menu-link" href="#section_5">@lang('master_pages.header.service')</a>
+                        <a class="footer-menu-link" href="{{ route('services.index') }}">@lang('master_pages.header.service')</a>
                     </li>
 
                     <li class="footer-menu-item">
@@ -46,23 +46,25 @@
                 <h5 class="site-footer-title mb-3">@lang('master_pages.header.contact')</h5>
 
                 <p class=" mb-2">
-                    <a target="_blank" href="https://maps.app.goo.gl/KSAsd8MyUS1EsBnJ8" class="site-footer-link">
-                        <i class="bi-geo-alt me-2"></i>@lang('master_pages.footer.address')
-                        @lang('master_pages.footer.addHCM')
+                    <a target="_blank" href="https://maps.app.goo.gl/KSAsd8MyUS1EsBnJ8" class="site-footer-link d-flex">
+                        <i class="bi-geo-alt me-2"></i>
+                        <span>@lang('master_pages.footer.address') @lang('master_pages.footer.addHCM')</span>
                     </a>
                 </p>
 
-                <p class=" mb-2">
+                <p class="d-flex mb-2">
                     <i class="bi bi-phone me-2 site-footer-link"></i>
+                    <span class="phone-list">
                     <span class="site-footer-link">@lang('master_pages.footer.phone')</span>
                     @foreach (__('contact.info.branch_1.phones') as $phone)
-                        <a href="tel:{{ str_replace(' ', '', $phone) }}" class="site-footer-link text-nowrap">{{ $phone }}</a>{{ $loop->last ? '' : ' -' }}
+                        <a href="tel:{{ str_replace(' ', '', $phone) }}" class="site-footer-link text-nowrap">{{ $phone }}</a>
                     @endforeach
+                    </span>
                 </p>
 
-                <p class=" mb-4 site-footer-link">
+                <p class="d-flex mb-4 site-footer-link">
                     <i class="bi bi-clock me-2"></i>
-                    @lang('master_pages.footer.workingHours')
+                    <span>@lang('master_pages.footer.workingHours')</span>
                 </p>
 
                 

@@ -37,6 +37,11 @@ return [
         'hours_detail' => 'Mon - Sat: 07:00 AM - 05:00 PM',
     ],
 
+    'map' => [
+        'label' => 'Choose a branch to view its map',
+        'directions' => 'Directions',
+    ],
+
     'form' => [
         'heading' => 'Request an Appointment',
         'name' => 'Your Full Name',

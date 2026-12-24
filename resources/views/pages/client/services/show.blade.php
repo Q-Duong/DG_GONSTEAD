@@ -70,17 +70,17 @@
             transition: color 0.2s;
         }
         .sidebar-service-link i {
-            color: #0071e3;
+            color: var(--brand);
             margin-right: 10px;
             font-size: 1.2rem;
         }
         .sidebar-service-link:hover, .sidebar-service-link.active {
-            color: #0071e3;
+            color: var(--brand);
         }
 
         /* Hộp Liên hệ nhanh */
         .quick-contact-box {
-            background: linear-gradient(135deg, #0071e3 0%, #005bb5 100%);
+            background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
             color: #fff;
             border-radius: 20px;
             padding: 30px 25px;
@@ -96,7 +96,7 @@
         }
         .btn-white-pill {
             background-color: #fff;
-            color: #0071e3;
+            color: var(--brand);
             border-radius: 980px;
             padding: 12px 25px;
             font-weight: 600;
@@ -107,7 +107,7 @@
         }
         .btn-white-pill:hover {
             transform: scale(1.05);
-            color: #005bb5;
+            color: var(--brand-dark);
         }
     </style>
 @endpush

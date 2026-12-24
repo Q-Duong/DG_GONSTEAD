@@ -15,6 +15,17 @@ return [
         'title_dn' => 'Da Nang Branch',
     ],
     
+    'filter' => [
+        'label' => 'Filter by branch',
+        'all' => 'All',
+        'hcm' => 'Ho Chi Minh City',
+        'hn' => 'Hanoi',
+        'ld' => 'Da Lat',
+        'dn' => 'Da Nang',
+        'zoom' => 'Enlarge',
+        'close' => 'Close',
+    ],
+
     'business' => [
         'role' => 'Legal Profile',
         'title' => 'Business Information',

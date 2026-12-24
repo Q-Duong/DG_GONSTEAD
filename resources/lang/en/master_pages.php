@@ -49,13 +49,13 @@ return [
         'news1' => [
             'date' => '12:18 28/02/2026',
             'title' => 'Dao Anh Dung - The pioneer building the foundation for standard spinal treatment in Vietnam',
-            'body' => 'HEALTH AND COMMUNITY INFORMATION CENTER',
+            'body' => 'Health and Community',
             'img_alt' => 'Dao Anh Dung',
         ],
         'news2' => [
             'date' => '16:43 24/03/2026',
             'title' => 'DG Gonstead and the mission of non-invasive spinal rehabilitation',
-            'body' => 'LAW & LIFE COMMUNICATION PORTAL',
+            'body' => 'Law & Life',
             'img_alt' => 'DG Gonstead Mission',
         ],
     ],
@@ -106,7 +106,7 @@ return [
 
     'testimonials' => [
         'title' => 'Customer Testimonials',
-        'subtitle' => 'Over 5,000+ patients have regained a pain-free life.',
+        'subtitle' => 'Over 18,000 patients have regained a pain-free life.',
         'button' => 'View more',
         'reviews' => [
             '1' => [
@@ -134,6 +134,8 @@ return [
 
     'button' => [
         'view_more' => 'View more',
+        'book' => 'Book a visit',
+        'read_article' => 'Read article',
     ],
 
     'social' => [

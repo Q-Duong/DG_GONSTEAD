@@ -101,7 +101,7 @@
         }
 
         .quote-icon {
-            color: #0071e3;
+            color: var(--brand);
             font-size: 2rem;
             opacity: 0.2;
             margin-bottom: 10px;
@@ -128,7 +128,7 @@
             width: 45px;
             height: 45px;
             border-radius: 50%;
-            background-color: #0071e3;
+            background-color: var(--brand);
             color: #fff;
             display: flex;
             align-items: center;
@@ -192,9 +192,8 @@
                         @endif
 
                         <div class="review-content-box">
-                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
-
                             @if ($review->content)
+                                <div class="quote-icon"><i class="bi bi-quote"></i></div>
                                 <div class="review-text">"{{ $review->content }}"</div>
                             @endif
 

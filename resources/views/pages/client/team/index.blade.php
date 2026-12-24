@@ -65,7 +65,7 @@
         }
 
         .apple-btn-primary {
-            background-color: #0071e3;
+            background-color: var(--brand);
             /* Màu xanh đặc trưng */
             color: #fff;
             border-radius: 980px;
@@ -77,12 +77,12 @@
         }
 
         .apple-btn-primary:hover {
-            background-color: #0077ed;
+            background-color: var(--brand-dark);
             color: #fff;
         }
 
         .apple-link {
-            color: #0071e3;
+            color: var(--brand);
             text-decoration: none;
             font-weight: 400;
             font-size: 1.05rem;
@@ -215,7 +215,7 @@
 
     <section class="section-padding section-bg-grey">
         <div class="container">
-            <div class="row">
+            <div class="row justify-content-center">
                 <div class="col-12 text-center mb-5">
                     <h3 class="mb-2">@lang('team.members.title')</h3>
                     <p class="text-muted">@lang('team.members.description')</p>
@@ -294,7 +294,7 @@
                             <p class="text-muted">@lang('team.trust.stat1')</p>
                         </div>
                         <div class="me-4">
-                            <h2 class="text-primary mb-0">10k+</h2>
+                            <h2 class="text-primary mb-0">18k+</h2>
                             <p class="text-muted">@lang('team.trust.stat2')</p>
                         </div>
                         <div>

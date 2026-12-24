@@ -70,7 +70,7 @@
         }
 
         .blog-content blockquote {
-            border-left: 4px solid #0071e3;
+            border-left: 4px solid var(--brand);
             padding-left: 20px;
             font-style: italic;
             color: #495057;
@@ -89,7 +89,7 @@
             margin-top: 60px;
         }
         .btn-back-to-news {
-            color: #0071e3;
+            color: var(--brand);
             text-decoration: none;
             font-weight: 500;
             display: inline-flex;
@@ -109,7 +109,7 @@
         }
 
         .social-icon-btn:hover {
-            color: #0071e3;
+            color: var(--brand);
         }
     </style>
 @endpush

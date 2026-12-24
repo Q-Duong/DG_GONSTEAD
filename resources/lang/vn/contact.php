@@ -37,6 +37,11 @@ return [
         'hours_detail' => 'Thứ 2 - Thứ 7: 07:00 - 17:00',
     ],
 
+    'map' => [
+        'label' => 'Chọn cơ sở để xem bản đồ',
+        'directions' => 'Chỉ đường',
+    ],
+
     'form' => [
         'heading' => 'Gửi yêu cầu đặt lịch',
         'name' => 'Họ và tên của bạn',

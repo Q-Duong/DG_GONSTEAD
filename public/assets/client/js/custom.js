@@ -5,7 +5,13 @@
 
     // COUNTER NUMBERS
     jQuery('.counter-thumb').appear(function() {
-      jQuery('.counter-number').countTo();
+      jQuery('.counter-number').countTo({
+        formatter: function (value) {
+          var number = String(Math.round(value));
+          var separator = this.getAttribute('data-separator');
+          return separator ? number.replace(/\B(?=(\d{3})+$)/g, separator) : number;
+        }
+      });
     });
     
     // CUSTOM LINK

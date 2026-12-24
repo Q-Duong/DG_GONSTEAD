@@ -32,7 +32,7 @@ return [
 
     'philosophy' => [
         'title' => 'Triết lý từ sự gắn kết tự nhiên, sự cộng hưởng hài hòa và sự kết hợp hoàn hảo',
-        'desc' => '“Cơ thể con người được ví như một cỗ máy vi diệu và cột sống không chỉ có chức năng nâng đỡ, mà còn là “chiếc áo giáp” bảo vệ hệ thần kinh trung ương – kết nối điều phối mọi hoạt động của cỗ máy đó. Nếu sự kết nối giữa não bộ và các bộ phận cơ thể bị ảnh hưởng, cỗ máy sẽ không thể làm việc hiệu quả và chỉ khi cột sống được điều chỉnh chính xác một cách chuẩn mực tự nhiên cơ thể bạn sẽ ăn uống ngon hơn, vận động tốt hơn, suy nghĩ tích cực hơn và chất lượng cuộc sống cũng từ đó sẽ tăng lên rất nhiều.”',
+        'desc' => '“Cơ thể con người được ví như một cỗ máy vi diệu và cột sống không chỉ có chức năng nâng đỡ, mà còn là “chiếc áo giáp” bảo vệ hệ thần kinh trung ương – kết nối điều phối mọi hoạt động của cỗ máy đó. Nếu sự kết nối giữa não bộ và các bộ phận cơ thể bị ảnh hưởng, cỗ máy sẽ không thể làm việc hiệu quả và chỉ khi cột sống được điều chỉnh chính xác một cách chuẩn mực tự nhiên, cơ thể bạn sẽ ăn uống ngon hơn, vận động tốt hơn, suy nghĩ tích cực hơn và chất lượng cuộc sống cũng từ đó sẽ tăng lên rất nhiều.”',
     ],
 
     'beliefs' => [

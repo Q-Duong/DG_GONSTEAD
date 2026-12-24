@@ -8,7 +8,7 @@
         .article-content { font-size: 1.15rem; line-height: 1.85; color: #1d1d1f; }
         .article-content h2, .article-content h3 { margin-top: 2.5rem; margin-bottom: 1rem; font-weight: 700; color: #1d1d1f; }
         .breadcrumb-custom { font-size: 0.95rem; margin-bottom: 2rem; }
-        .breadcrumb-custom a { color: #0071e3; text-decoration: none; }
+        .breadcrumb-custom a { color: var(--brand); text-decoration: none; }
         .breadcrumb-custom a:hover { text-decoration: underline; }
         .author-box { background: #f8f9fa; border-radius: 16px; padding: 20px; display: flex; align-items: center; margin: 30px 0; border: 1px solid #eaeaea; }
         .disclaimer-box { font-size: 0.9rem; color: #86868b; border-top: 1px solid #d2d2d7; padding-top: 20px; margin-top: 40px; font-style: italic; }

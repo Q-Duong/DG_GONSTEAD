@@ -41,7 +41,7 @@ return [
         ]
     ],
 
-    'note' => 'Và nhiều bệnh lý khác ...',
+    'note' => 'Và nhiều bệnh lý khác...',
 
     'list' => [
         'dau-moi-lung' => [
@@ -67,7 +67,7 @@ return [
             'desc' => 'Đau nhức vùng cổ, vai, gáy thường đến từ việc sai tư thế, stress hoặc làm việc quá sức. Phương pháp Gonstead giúp giảm đau nhanh chóng, thư giãn cơ bắp, phục hồi vận động linh hoạt và cải thiện chất lượng cuộc sống.',
             'icon' => 'bi-activity',
             'content' => '
-                <h3>Nguyên nhân gây Cổ – Vai – Gáy</h3>
+                <h3>Nguyên nhân gây Đau Cổ – Vai – Gáy</h3>
                 <p>Thoát vị đĩa đệm thường xảy ra do sai tư thế trong thời gian dài, chấn thương hoặc lão hóa tự nhiên. Đĩa đệm bị chệch ra khỏi vị trí ban đầu, chèn ép lên rễ thần kinh gây ra các cơn đau buốt dai dẳng.</p>
                 
                 <h3>Phương pháp điều trị tại DG Gonstead</h3>

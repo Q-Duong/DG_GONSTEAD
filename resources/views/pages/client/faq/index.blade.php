@@ -5,14 +5,14 @@
     <style>
         /* Các CSS Accordion giữ nguyên như bản trước */
         .faq-accordion .accordion-item { border: none; border-bottom: 1px solid #eaeaea; background-color: transparent; margin-bottom: 10px; }
-        .faq-accordion .accordion-button { background-color: #f8f9fa; border-radius: 12px !important; padding: 20px 24px; font-size: 1.15rem; font-weight: 600; color: #1d1d1f; box-shadow: none !important; transition: all 0.3s ease; }
-        .faq-accordion .accordion-button:not(.collapsed) { background-color: #0071e3; color: #fff; }
+        .faq-accordion .accordion-button { background-color: #f8f9fa; border-radius: 12px !important; padding: 20px 24px; font-size: 1.15rem; font-weight: 600; line-height: 1.4; gap: 12px; color: #1d1d1f; box-shadow: none !important; transition: all 0.3s ease; }
+        .faq-accordion .accordion-button:not(.collapsed) { background-color: var(--brand); color: #fff; }
         .faq-accordion .accordion-button::after { filter: brightness(0); transition: transform 0.3s ease; }
         .faq-accordion .accordion-button:not(.collapsed)::after { filter: brightness(0) invert(1); }
         .faq-accordion .accordion-body { padding: 24px; font-size: 1.05rem; line-height: 1.8; color: #495057; background-color: #fff; border-radius: 0 0 12px 12px; }
-        .defense-box { background: rgba(0, 113, 227, 0.05); border-left: 4px solid #0071e3; padding: 15px 20px; border-radius: 0 8px 8px 0; margin-bottom: 1.5rem; }
-        .btn-read-more { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #0071e3; text-decoration: none; margin-top: 15px; }
-        .btn-read-more:hover { text-decoration: underline; color: #005bb5; }
+        .defense-box { background: rgba(29, 79, 177, 0.05); border-left: 4px solid var(--brand); padding: 15px 20px; border-radius: 0 8px 8px 0; margin-bottom: 1.5rem; }
+        .btn-read-more { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--brand); text-decoration: none; margin-top: 15px; }
+        .btn-read-more:hover { text-decoration: underline; color: var(--brand-dark); }
     </style>
 @endpush
 

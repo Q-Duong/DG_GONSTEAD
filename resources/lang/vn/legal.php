@@ -15,6 +15,17 @@ return [
         'title_dn' => 'Cơ sở Đà Nẵng',
     ],
     
+    'filter' => [
+        'label' => 'Lọc theo cơ sở',
+        'all' => 'Tất cả',
+        'hcm' => 'Hồ Chí Minh',
+        'hn' => 'Hà Nội',
+        'ld' => 'Đà Lạt',
+        'dn' => 'Đà Nẵng',
+        'zoom' => 'Phóng to',
+        'close' => 'Đóng',
+    ],
+
     'business' => [
         'role' => 'Hồ sơ pháp lý',
         'title' => 'Thông tin Doanh nghiệp',

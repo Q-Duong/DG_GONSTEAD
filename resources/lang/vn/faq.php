@@ -124,11 +124,11 @@ return [
         'thoat-vi-dia-dem-chua-bang-cach-nao-bao-lau-thi-khoi' => [
             'seo_title' => 'Điều trị thoát vị đĩa đệm bằng Gonstead: Cách chữa và thời gian | DG Gonstead',
             'seo_description' => 'Phương pháp Gonstead tìm và chỉnh sửa sai lệch cột sống để loại bỏ chèn ép, giúp phục hồi thoát vị đĩa đệm tận gốc thay vì chỉ tập trung vào triệu chứng.',
-            'question' => '4. Thoát vị đĩa đệm rất nhiều người nói là bệnh không chữa được phải sống chung với bệnh vậy DG Gonstead chữa bằng cách nào, bao lâu thì khỏi?',
+            'question' => '4. Thoát vị đĩa đệm rất nhiều người nói là bệnh không chữa được, phải sống chung với bệnh, vậy DG Gonstead chữa bằng cách nào, bao lâu thì khỏi?',
             'date' => '13 tháng 08, 2026',
             'short_answer' => 'Thay vì chỉ quan tâm đến mức độ tổn thương, Gonstead tập trung tìm và chỉnh sửa sai lệch cột sống (subluxation) - nguyên nhân gốc rễ gây chèn ép và thoát vị đĩa đệm.',
             'full_content' => '
-                <p>Mọi người thường hay quan tâm đến đĩa đệm đã bị tổn thương mức độ nào, thoát vị bao nhiêu xẹp chưa ... còn phương pháp Gonstead thì quan tâm tới nguyên nhân nguồn gốc tại sao đĩa đệm lại bị tổn thương dẫn đến thoát vị?</p>
+                <p>Mọi người thường hay quan tâm đến đĩa đệm đã bị tổn thương mức độ nào, thoát vị bao nhiêu, xẹp chưa... còn phương pháp Gonstead thì quan tâm tới nguyên nhân nguồn gốc tại sao đĩa đệm lại bị tổn thương dẫn đến thoát vị?</p>
                 <p>Đĩa đệm bị tổn thương đa phần đều do sai lệch cột sống (subluxation) gây chèn ép dẫn đến tổn thương thoát vị đĩa đệm và phương pháp Gonstead dựa trên khoa học và kỹ thuật để tìm đúng điểm sai lệch đó và chỉnh lại cho đúng, và hiển nhiên khi không còn chèn ép thì cơ thể sẽ không còn đau, đĩa đệm sẽ không thoát vị thêm nữa kết hợp với việc tập luyện giữ gìn tư thế đúng thì sau đó thoát vị đĩa đệm không còn là vấn đề nan giải nữa.</p>
             ',
         ],
@@ -138,10 +138,10 @@ return [
             'seo_description' => 'DG Gonstead đã điều trị cho hơn 18.000 bệnh nhân trong 2 năm với tỷ lệ thành công lên đến 90%, không xâm lấn, không dùng thuốc, không phẫu thuật.',
             'question' => '5. Có ai chữa trị ở đây thành công chưa?',
             'date' => '13 tháng 08, 2026',
-            'short_answer' => 'Hơn 10.000 bệnh nhân trong 2 năm hoạt động với tỷ lệ thành công lên đến 90%. Chúng tôi luôn cố gắng hết sức dùng khoa học kỹ thuật của phương pháp Gonstead để cứu chữa mà không cần xâm lấn, không dùng thuốc và không phẫu thuật.',
+            'short_answer' => 'Hơn 18.000 bệnh nhân trong 2 năm hoạt động với tỷ lệ thành công lên đến 90%. Chúng tôi luôn cố gắng hết sức dùng khoa học kỹ thuật của phương pháp Gonstead để cứu chữa mà không cần xâm lấn, không dùng thuốc và không phẫu thuật.',
             'full_content' => '
-                <p>Hơn 10.000 bệnh nhân trong 2 năm hoạt động, tỷ lệ thành công lên đến 90%, ở DG Gonstead chúng tôi không nói bệnh gì cũng chữa được cũng không phải là thần y nhưng trên tâm thế sẽ cố gắng hết sức để dùng khoa học kỹ thuật của phương pháp Gonstead để cứu chữa những người gặp vấn đề về thần kinh cột sống mà không cần xâm lấn, không dùng thuốc và không phẫu thuật.</p>
-                <p>Tất cả bệnh nhân trong các chia sẻ trên các nền tảng mạng xã hội đều là thật, còn có nhiều người nói ác ý nói toàn diễn viên đi thuê, các bạn có thể kiểm tra liên hệ hỏi trực tiếp thoải mái, DG Gonstead cam kết tất cả đều là những chia sẻ từ các bệnh nhân người thật việc thật.</p>
+                <p>Hơn 18.000 bệnh nhân trong 2 năm hoạt động, tỷ lệ thành công lên đến 90%, ở DG Gonstead chúng tôi không nói bệnh gì cũng chữa được cũng không phải là thần y nhưng trên tâm thế sẽ cố gắng hết sức để dùng khoa học kỹ thuật của phương pháp Gonstead để cứu chữa những người gặp vấn đề về thần kinh cột sống mà không cần xâm lấn, không dùng thuốc và không phẫu thuật.</p>
+                <p>Tất cả bệnh nhân trong các chia sẻ trên các nền tảng mạng xã hội đều là thật, còn có nhiều người ác ý nói toàn là diễn viên đi thuê, các bạn có thể kiểm tra liên hệ hỏi trực tiếp thoải mái, DG Gonstead cam kết tất cả đều là những chia sẻ từ các bệnh nhân người thật việc thật.</p>
             ',
         ],
     ]
