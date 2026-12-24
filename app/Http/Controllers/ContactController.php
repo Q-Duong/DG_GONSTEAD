@@ -42,13 +42,17 @@ public function submitAppointment(Request $request)
         return back()->with('success', 'Đăng ký đặt lịch thành công!');
 
     } catch (\Exception $e) {
+        // Ghi nhật ký để biết vì sao thư không gửi được
+        report($e);
+        $errorMessage = 'Hệ thống chưa gửi được yêu cầu. Vui lòng gọi 1900 633 287 để đặt lịch.';
+
         if ($request->wantsJson()) {
             return response()->json([
                 'status' => 'error',
-                'message' => 'Có lỗi xảy ra trong quá trình gửi. Vui lòng thử lại sau!'
+                'message' => $errorMessage
             ], 500);
         }
-        return back()->withInput()->withErrors(['error' => 'Có lỗi xảy ra!']);
+        return back()->withInput()->withErrors(['error' => $errorMessage]);
     }
 }
 }
