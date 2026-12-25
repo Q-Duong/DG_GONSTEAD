@@ -34,7 +34,7 @@ return [
             'phones' => ['1900 633 287', '0787 60 1319', '0787 79 1319'],
         ],
         'hours_title' => 'Giờ làm việc chung',
-        'hours_detail' => 'Thứ 2 - Thứ 7: 07:00 - 17:00',
+        'hours_detail' => 'Thứ 2 - Thứ 7: 08:00 - 17:00',
     ],
 
     'map' => [

@@ -27,7 +27,7 @@ return [
         'quickLinks' => 'Quick Links',
         'hotline' => 'Hotline:',
         'phone' => 'Phone:',
-        'workingHours' => 'Working Hours: Mon - Sat 7:00 - 17:00',
+        'workingHours' => 'Working Hours: Mon - Sat 8:00 - 17:00',
         'address' => 'Address:',
         'addHCM' => '94 Dong Van Cong, Cat Lai Ward, Ho Chi Minh City (Intersection with Ta Hien Street)',
         'addDL' => 'Da Lat City',

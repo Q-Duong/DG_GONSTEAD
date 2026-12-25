@@ -34,7 +34,7 @@ return [
             'phones' => ['1900 633 287', '0787 60 1319', '0787 79 1319'],
         ],
         'hours_title' => 'Working Hours',
-        'hours_detail' => 'Mon - Sat: 07:00 AM - 05:00 PM',
+        'hours_detail' => 'Mon - Sat: 08:00 AM - 05:00 PM',
     ],
 
     'map' => [
